@@ -115,7 +115,7 @@ const SITE = {
       type: "Juego deportivo",
       description:
         "Los bolos vascos de tres bolos en canal, en tu móvil. Cae en la chapa, no te vayas a la kalea y tumba los tres. " +
-        "Física realista, viento, partidas online con código de sala, y una tienda con 6 bolas y 5 boleras distintas.",
+        "Física realista, viento, partidas online con código de sala, y una tienda de bolas y boleras.",
       folder: "img/proyectos/hiru-txirlo/",
       icon: "icono.png",
       cover: "portada.jpg",
@@ -127,14 +127,14 @@ const SITE = {
         ["04-canal-y-grada.jpg", "El canal y el público en la grada"],
         ["05-hiru.jpg", "¡Hiru! Los tres bolos al suelo"],
         ["06-sala-online.jpg", "Sala online con código para tus amigos"],
-        ["07-tienda.jpg", "Tienda con 6 bolas y 5 boleras distintas"],
+        ["07-tienda.jpg", "Tienda de bolas y boleras"],
         ["08-clasificacion.jpg", "Clasificación final"],
         ["09-ayuda-euskera.jpg", "Ayuda y vocabulario, también en euskera"]
       ],
       languages: ["Euskera", "Castellano", "English", "Français"],
-      packageId: "com.hirutxirlo.bolos",
-      published: false,
-      status: "Próximamente",
+      packageId: "com.valdepony.hirutxirlo",
+      published: true,
+      status: "",
       privacy: "privacidad/hiru-txirlo.html"
     },
     {
@@ -158,8 +158,8 @@ const SITE = {
       ],
       languages: ["Castellano", "English", "Français"],
       packageId: "com.valdepony.mimaleta",
-      published: false,
-      status: "Próximamente",
+      published: true,
+      status: "",
       privacy: "privacidad/mi-maleta.html"
     },
     {
