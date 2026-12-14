@@ -217,6 +217,35 @@ const SITE = {
       privacy: "privacidad/abyssal.html"
     },
     {
+      id: "lobotomia",
+      name: "Lobotomía",
+      type: "Juego incremental",
+      description:
+        "Toca para operar a los pacientes de la Clínica del Dr. Picahielo, contrata ayudantes que trabajan solos, " +
+        "sube de planta y vence a los jefes. Comedia de dibujos, sin sangre: nuestro tercer juego incremental, " +
+        "un prototipo en fase beta.",
+      folder: "img/proyectos/lobotomia/",
+      icon: "icono.png",
+      iconBg: "#bfe8d4",
+      cover: "portada.jpg",
+      color: "#173b32",
+      playIcon: "🔨",
+      screenshots: [
+        ["captura-01.jpg", "Bienvenido a la clínica del Dr. Picahielo"],
+        ["captura-02.jpg", "Toca, toca, toca… ¡lobotomía!"],
+        ["captura-03.jpg", "Contrata ayudantes… ¡y hasta un robot!"],
+        ["captura-04.jpg", "Cascos, cazos, escafandras… ¡rómpelos!"],
+        ["captura-05.jpg", "Cada planta termina con un jefe"],
+        ["captura-06.jpg", "Sube de planta: más difícil, más puntos"],
+        ["captura-07.jpg", "Gana el Premio Nobel… ¡y vuelta a empezar!"]
+      ],
+      languages: ["Castellano", "English", "Français"],
+      packageId: "com.valdepony.lobotomia",
+      published: false,
+      status: "En fase beta",
+      privacy: "privacidad/lobotomia.html"
+    },
+    {
       id: "pilates-en-casa",
       name: "Pilates en casa",
       type: "App de ejercicio",
