@@ -246,6 +246,34 @@ const SITE = {
       privacy: "privacidad/lobotomia.html"
     },
     {
+      id: "yoga-peques",
+      name: "Yoga Peques",
+      type: "App infantil",
+      description:
+        "Yoga para niños con animales: un oso hace la montaña, un flamenco se queda a la pata coja, una tortuga se esconde en su caparazón… " +
+        "19 posturas y 5 aventuras de unos 15 minutos, con música tranquila y pegatinas de premio. Sin anuncios y sin recoger ningún dato.",
+      folder: "img/proyectos/yoga-peques/",
+      icon: "icono.png",
+      iconBg: "#ffdfa6",
+      cover: "portada.jpg",
+      color: "#ff7a59",
+      playIcon: "🦁",
+      screenshots: [
+        ["captura-01.jpg", "Yoga para niños con animales"],
+        ["captura-02.jpg", "Cada animal enseña su postura"],
+        ["captura-03.jpg", "¡A practicar, con el tiempo en pantalla!"],
+        ["captura-04.jpg", "19 posturas de animales"],
+        ["captura-05.jpg", "5 aventuras de unos 15 minutos"],
+        ["captura-06.jpg", "Pegatinas y días seguidos"],
+        ["captura-07.jpg", "Sin anuncios, sin compras y sin datos"]
+      ],
+      languages: ["Castellano", "English", "Français", "Italiano"],
+      packageId: "com.valdepony.yogapeques",
+      published: false,
+      status: "Próximamente",
+      privacy: "privacidad/yoga-peques.html"
+    },
+    {
       id: "pilates-en-casa",
       name: "Pilates en casa",
       type: "App de ejercicio",
