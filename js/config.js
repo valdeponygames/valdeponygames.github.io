@@ -44,8 +44,6 @@ const SITE = {
      - status: texto de la etiqueta si NO está publicado ("Próximamente", "En desarrollo"…)
      - color: color de fondo mientras cargan las imágenes
      - privacy: ruta a su política de privacidad ("" si no tiene)
-     - playInBrowserUrl: enlace para jugarlo directamente en el navegador, si lo tiene ("" si no)
-     - playIcon: emoji de ese botón (opcional; por defecto ▶️)
      --------------------------------------------------------- */
   projects: [
     {
@@ -169,13 +167,11 @@ const SITE = {
       description:
         "Varea el olivo, recoge la aceituna antes de que se estropee y haz aceite de más o menos calidad según " +
         "cómo la trates. De noche gestionas la finca: mejoras, bodega, encargos, clima y plagas, campaña tras campaña. " +
-        "Nuestro primer juego incremental: un prototipo en fase beta, jugable ya en el navegador.",
+        "Nuestro primer juego incremental: un prototipo en fase beta.",
       folder: "img/proyectos/olivar-incremental/",
       icon: "icono.png",
       cover: "portada.jpg",
       color: "#1f2a16",
-      playInBrowserUrl: "https://valdeponygames.github.io/olivar-incremental/",
-      playIcon: "🫒",
       screenshots: [
         ["captura-01.jpg", "Pantalla de inicio: elige campaña y continúa donde lo dejaste"],
         ["captura-02.jpg", "De día: varea el olivo y recoge la aceituna antes de que se estropee"],
@@ -183,7 +179,7 @@ const SITE = {
         ["captura-04.jpg", "Al completar el olivar: resumen de la campaña y mejoras permanentes"]
       ],
       languages: ["Castellano", "English", "Français"],
-      packageId: "",
+      packageId: "com.valdepony.avarear",
       published: false,
       status: "En fase beta",
       privacy: "privacidad/olivar-incremental.html"
@@ -195,14 +191,12 @@ const SITE = {
       description:
         "El jardín de las profundidades: lanza Luminas a una cámara abisal, fusiona las iguales para que suban de nivel " +
         "(hasta 10 criaturas distintas) y usa las monedas y la energía para mejorar el lanzador, el generador y el imán, " +
-        "y reparar la instalación. Nuestro segundo juego incremental: un prototipo en fase beta, jugable ya en el navegador.",
+        "y reparar la instalación. Nuestro segundo juego incremental.",
       folder: "img/proyectos/abyssal/",
       icon: "icono.png",
       iconBg: "#0a1a2b",
       cover: "portada.jpg",
       color: "#0a1a2b",
-      playInBrowserUrl: "https://valdeponygames.github.io/abyssal/",
-      playIcon: "🔱",
       screenshots: [
         ["captura-01.jpg", "Pantalla de inicio, con las 10 criaturas por descubrir"],
         ["captura-02.jpg", "Lanza Luminas y mira cómo rebotan por la cámara"],
@@ -211,9 +205,9 @@ const SITE = {
         ["captura-05.jpg", "¡Provoca una Supernova!"]
       ],
       languages: ["Castellano", "English", "Français"],
-      packageId: "",
-      published: false,
-      status: "En fase beta",
+      packageId: "com.valdepony.abyssal",
+      published: true,
+      status: "",
       privacy: "privacidad/abyssal.html"
     },
     {
@@ -229,7 +223,6 @@ const SITE = {
       iconBg: "#bfe8d4",
       cover: "portada.jpg",
       color: "#173b32",
-      playIcon: "🔨",
       screenshots: [
         ["captura-01.jpg", "Bienvenido a la clínica del Dr. Picahielo"],
         ["captura-02.jpg", "Toca, toca, toca… ¡lobotomía!"],
@@ -257,7 +250,6 @@ const SITE = {
       iconBg: "#ffdfa6",
       cover: "portada.jpg",
       color: "#ff7a59",
-      playIcon: "🦁",
       screenshots: [
         ["captura-01.jpg", "Yoga para niños con animales"],
         ["captura-02.jpg", "Cada animal enseña su postura"],
