@@ -211,6 +211,25 @@ const SITE = {
       privacy: "privacidad/abyssal.html"
     },
     {
+      id: "doodle-race",
+      name: "Doodle Race",
+      type: "Juego de carreras",
+      description:
+        "Dibuja con el dedo la forma de tu vehículo y lánzate a la pista: cuanto mejor dibujes, mejor corre. " +
+        "Niveles generados, monedas, turbos y tienda de skins. Nuestro proyecto más nuevo, todavía en desarrollo.",
+      folder: "img/proyectos/doodle-race/",
+      icon: "icono.png",
+      iconBg: "#fbf7ec",
+      cover: "portada.jpg",
+      color: "#26215c",
+      screenshots: [],
+      languages: ["Castellano"],
+      packageId: "com.garabatos.carrera",
+      published: false,
+      status: "En desarrollo",
+      privacy: "privacidad/doodle-race.html"
+    },
+    {
       id: "lobotomia",
       name: "Lobotomía",
       type: "Juego incremental",
