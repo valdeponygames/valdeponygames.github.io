@@ -276,8 +276,16 @@ const SITE = {
       icon: "icono.png",
       cover: "portada.jpg",
       color: "#4a2d78",
-      screenshots: [],
-      languages: ["Castellano"],
+      screenshots: [
+        ["captura-01.jpg", "Pilates en casa, a tu ritmo"],
+        ["captura-02.jpg", "Lila te guía paso a paso"],
+        ["captura-03.jpg", "Rutinas con tabla de pilates"],
+        ["captura-04.jpg", "Y sin tabla: esterilla y pesas"],
+        ["captura-05.jpg", "35 ejercicios bien explicados"],
+        ["captura-06.jpg", "Sigue tu racha cada día"],
+        ["captura-07.jpg", "Música lofi, voz y 3 idiomas"]
+      ],
+      languages: ["Castellano", "English", "Français"],
       packageId: "com.valdepony.pilatesencasa",
       published: false,
       status: "Próximamente",
